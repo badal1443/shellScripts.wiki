@@ -14,3 +14,13 @@ Check version of Java
 
 java -version
 
+----------
+
+Installing ANT
+
+sudo yum update -y
+
+sudo yum install ant -y
+
+
+
