@@ -13,3 +13,9 @@ Linux kernel details
 uname -a for all the info
 
 check uname --help for all the available commands.
+
+history <n> List the history of commands executed in shell.
+
+Example : history 5 
+
+
